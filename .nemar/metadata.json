@@ -1,0 +1,127 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Djanian, Shagen": {
+      "orcid": "0000-0001-8798-2972",
+      "affiliations": [
+        {
+          "name": "Aalborg University",
+          "identifier": "https://ror.org/04m5j1k67",
+          "scheme": "ROR"
+        },
+        {
+          "name": "SoundFocus"
+        }
+      ]
+    },
+    "Nielsen, Thomas Dyhre": {
+      "orcid": "0000-0002-4823-6341",
+      "affiliations": [
+        {
+          "name": "Aalborg University",
+          "identifier": "https://ror.org/04m5j1k67",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Nielsen, Søren H.": {
+      "orcid": "0009-0004-2157-3390",
+      "affiliations": [
+        {
+          "name": "Aarhus University",
+          "identifier": "https://ror.org/01aj84f44",
+          "scheme": "ROR"
+        },
+        {
+          "name": "SoundFocus"
+        }
+      ]
+    },
+    "Bruun, Anders": {
+      "orcid": "0000-0003-1208-5155",
+      "affiliations": [
+        {
+          "name": "Aalborg University",
+          "identifier": "https://ror.org/04m5j1k67",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16919071",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1088/1361-6579/ae5458",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001332",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001332",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "11.95 GB (18 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "The Aalborg University Wearable Sleep Study (AAUWSS) dataset contains overnight recordings from 13 participants with no diagnosed sleep disorders. Each wore a polysomnography (PSG) system and an Empatica E4 wearable. Sleep was manually scored by a rater following AASM guidelines. The dataset supports research on sleep stage classification from consumer-grade ECG and PPG signals.",
+  "methods_description": "Thirteen participants with no previously diagnosed sleep issues stayed overnight while wearing PSG and the Empatica E4 wearable. Sleep stages were manually scored by a rater according to AASM guidelines. The EDF recordings were converted to BIDS without altering the signal values.",
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "Sleep Stages",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
+    },
+    {
+      "term": "Photoplethysmography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017156"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "deep learning"
+    }
+  ],
+  "source_hash": "77b85c2802ad5c36be3e91bc9a7fa2b7c1557ab458b0725a558ac78cab3484e0"
+}
