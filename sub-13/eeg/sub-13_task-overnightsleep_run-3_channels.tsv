@@ -1,0 +1,84 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+1 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+1-2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+1-F	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+2 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+2-F	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+Abdomen	RESP	V	0.0	4000.15	Respiration	25	good	n/a
+Abdomen CaL	RESP	n/a	0.0	4000.15	Respiration	25	good	n/a
+Abdomen Fast	RESP	V	0.0	4000.15	Respiration	200	good	n/a
+Abdomen Raw	RESP	n/a	0.0	4000.15	Respiration	200	good	n/a
+Activity	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a
+Light	MISC	n/a	0.0	4000.15	Miscellaneous	1	good	n/a
+Ambient Light C1	MISC	n/a	0.0	4000.15	Miscellaneous	250	good	n/a
+Audio	MISC	n/a	0.0	4000.15	Miscellaneous	8000.3	good	n/a
+Audio Volume	MISC	n/a	0.0	4000.15	Miscellaneous	100	good	n/a
+Audio Volume dB	MISC	n/a	0.0	4000.15	Miscellaneous	100	good	n/a
+C3	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+C3 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+C3-M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+C4	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+C4 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+C4-M1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+cRIP Flow	RESP	n/a	0.0	4000.15	Respiration	25	good	n/a
+cRIP Sum	EEG	V	0.0	4000.15	ElectroEncephaloGram	25	good	n/a
+Device Current	EEG	A	0.0	4000.15	ElectroEncephaloGram	100	good	n/a
+E1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+E1 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+E1-M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+E2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+E2 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+E2-M1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+ECG	ECG	V	0.0	4000.15	ElectroCardioGram	200	good	n/a
+ECG Impedance	ECG	Ohm	0.0	4000.15	ElectroCardioGram	1	good	n/a
+Elevation	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a
+F	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+F Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+F3	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+F3 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+F3-M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+F4	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+F4 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+F4-M1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+Flow	RESP	n/a	0.0	4000.15	Respiration	200	good	n/a
+Flow Limitation	RESP	n/a	0.0	4000.15	Respiration	5	good	n/a
+Heart Rate	MISC	n/a	0.0	4000.15	Miscellaneous	3	good	n/a
+Inductance Abdom-0	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	8000.3	good	n/a
+Inductance Abdom-1	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	8000.3	good	n/a
+Inductance Thora-0	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	8000.3	good	n/a
+Inductance Thora-1	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	8000.3	good	n/a
+K	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	25	good	n/a
+Left Leg	EMG	V	0.0	4000.15	ElectroMyoGram	200	good	n/a
+Left Leg Impedan	EMG	Ohm	0.0	4000.15	ElectroMyoGram	1	good	n/a
+M1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+M1 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+M1M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+M2 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+Nasal Pressure	RESP	n/a	0.0	4000.15	Respiration	200	good	n/a
+O1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+O1 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+O1-M2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+O2	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+O2 Impedance	EEG	Ohm	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+O2-M1	EEG	V	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+PosAngle	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a
+Raw Pressure	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	200	good	n/a
+Resp Rate	RESP	n/a	0.0	4000.15	Respiration	25	good	n/a
+Right Leg	EMG	V	0.0	4000.15	ElectroMyoGram	200	good	n/a
+Right Leg Impeda	EMG	Ohm	0.0	4000.15	ElectroMyoGram	1	good	n/a
+RIP Flow	RESP	n/a	0.0	4000.15	Respiration	25	good	n/a
+RIP Phase	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	1	good	n/a
+RIP Sum	EEG	V	0.0	4000.15	ElectroEncephaloGram	25	good	n/a
+RSSIStreaming	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	50	good	n/a
+Snore	RESP	n/a	0.0	4000.15	Respiration	200	good	n/a
+Thorax	RESP	V	0.0	4000.15	Respiration	25	good	n/a
+Thorax Fast	RESP	V	0.0	4000.15	Respiration	200	good	n/a
+Thorax Raw	RESP	n/a	0.0	4000.15	Respiration	200	good	n/a
+Voltage (battery	EEG	V	0.0	4000.15	ElectroEncephaloGram	100	good	n/a
+Voltage (core)	EEG	V	0.0	4000.15	ElectroEncephaloGram	100	good	n/a
+X Axis	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a
+Y Axis	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a
+Z Axis	EEG	n/a	0.0	4000.15	ElectroEncephaloGram	20	good	n/a

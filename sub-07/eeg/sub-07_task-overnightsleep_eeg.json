@@ -1,0 +1,19 @@
+{
+  "TaskName": "Overnight sleep with polysomnography",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 8000.2,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 31319.999875003126,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 72,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 2,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Overnight stay of 13 subjects with no prior diagnosed sleep issues wearing PSG (EEG, ECG, EMG, EOG at 200 Hz) and the Empatica E4 wearable, at Respiration Center West, Aarhus University Hospital, 24 March to 4 April 2023; sleep scored by a single rater according to AASM guidelines (record description)."
+}

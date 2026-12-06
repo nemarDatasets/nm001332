@@ -1,0 +1,24 @@
+{
+  "Name": "Aalborg University Wearable Sleep Study (AAUWSS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Djanian, Shagen",
+    "Nielsen, Thomas Dyhre",
+    "Nielsen, Søren H.",
+    "Bruun, Anders"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.16919071",
+      "URL": "https://zenodo.org/records/16919071"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1088/1361-6579/ae5458",
+    "https://zenodo.org/records/16919071"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

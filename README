@@ -1,0 +1,43 @@
+# Aalborg University Wearable Sleep Study (AAUWSS)
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Aalborg University Wearable Sleep Study (AAUWSS). This deposit contains 13 participant(s); 16 EEG recording(s); task(s): overnightsleep. Source record: https://zenodo.org/records/16919071.
+Abstract This repository contains the Aalborg University Wearable Sleep Study (AAUWSS) dataset. This reprises of an overnight stay of 13 subjects wearing PSG and the wearable Empatica E4. The subject's sleep was scored by a manual rater according to the AASM guidelines. This repository accompanies the publication Djanian S, Nielsen TD, Nielsen SH, Bruun A. Towards real-time sleep stage classification: A deep learning approach leveraging PPG and ECG. Physiol Meas. Published online March 18, 2026. doi:10.1088/1361-6579/ae5458. Both should be cited if used. Code to process these files is available on the accompanying GitHub for the publication. Background There is a lack of consumer sleep technology datasets that are gathered alongside a PSG and sleep-staged according to the AASM guidelines. The focus of this dataset was to use ECG and PPG data, but for completeness’s sake, the rest of the data gathered is also added, as the other sensors might aid further research into sleep stage classification. The data in this study were used to classify sleep using deep learning. Methods We gathered 13 subjects with no prior diagnosed sleep issues and had them stay overnight sleeping with a PSG, 
+
+This BIDS dataset contains 16 recordings (16 EDF) from 13 subject labels, 104.5 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Djanian, Shagen, Nielsen, Thomas Dyhre, Nielsen, Søren H., Bruun, Anders. "Aalborg University Wearable Sleep Study (AAUWSS)". https://zenodo.org/records/16919071. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Aalborg University Wearable Sleep Study (AAUWSS), https://doi.org/10.5281/zenodo.16919071 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1088/1361-6579/ae5458
+
+## What was converted
+- Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names carry no task name; the task label `sleep` was taken from the upstream record text (the upstream record description names the paradigm 'PSG' ("...rises of an overnight stay of 13 subjects wearing PSG and the wearable Empatica E4. The subject's sleep..."); no file or folder name carries a task name).
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 13 subject labels result.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 8000.2 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 13 participant(s); 16 EEG recording(s); task(s): overnightsleep; device (sidecar): n/a; sampling 8000.2 Hz (conversion is signal-identical; details in Conversion above).
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
