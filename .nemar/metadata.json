@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
+  "description": "The Aalborg University Wearable Sleep Study (AAUWSS) dataset contains overnight recordings from 13 volunteers without diagnosed sleep problems. Each wore polysomnography (PSG) and a wearable Empatica E4 device. Sleep was manually scored by a rater according to AASM guidelines. The data support research on sleep stage classification from consumer-grade sensors such as PPG and ECG.",
+  "methods_description": "Thirteen participants with no previously diagnosed sleep issues stayed overnight while monitored with PSG and the Empatica E4 wearable. Sleep stages were manually scored by a rater following AASM guidelines. Recordings are stored as EDF files, with 16 recordings totalling about 104.5 hours.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Djanian, Shagen": {
       "orcid": "0000-0001-8798-2972",
@@ -49,6 +54,32 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "Photoplethysmography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017156"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "EEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.16919071",
@@ -71,16 +102,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Aalborg University Wearable Sleep Study (AAUWSS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "11.95 GB (18 files)"
+    "23.90 GB (34 files)"
   ],
   "formats": [
     ".edf",
@@ -90,38 +118,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "The Aalborg University Wearable Sleep Study (AAUWSS) dataset contains overnight recordings from 13 participants with no diagnosed sleep disorders. Each wore a polysomnography (PSG) system and an Empatica E4 wearable. Sleep was manually scored by a rater following AASM guidelines. The dataset supports research on sleep stage classification from consumer-grade ECG and PPG signals.",
-  "methods_description": "Thirteen participants with no previously diagnosed sleep issues stayed overnight while wearing PSG and the Empatica E4 wearable. Sleep stages were manually scored by a rater according to AASM guidelines. The EDF recordings were converted to BIDS without altering the signal values.",
-  "keywords": [
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "Sleep Stages",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
-    },
-    {
-      "term": "Photoplethysmography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017156"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "deep learning"
-    }
-  ],
-  "source_hash": "77b85c2802ad5c36be3e91bc9a7fa2b7c1557ab458b0725a558ac78cab3484e0"
+  "source_hash": "a39773644326bbed2af4ff1f0ec2e4ede1c513e59726ebd0a280c173b88d9256"
 }
