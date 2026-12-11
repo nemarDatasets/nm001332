@@ -10,15 +10,15 @@ This BIDS dataset contains 16 recordings (16 EDF) from 13 subject labels, 104.5 
 
 ## Citation and contact
 
-Djanian, Shagen, Nielsen, Thomas Dyhre, Nielsen, Søren H., Bruun, Anders. "Aalborg University Wearable Sleep Study (AAUWSS)". https://zenodo.org/records/16919071. This deposit is a signal-identical BIDS conversion of that release.
+Djanian, Shagen, Nielsen, Thomas Dyhre, Nielsen, Søren H., Bruun, Anders. "Aalborg University Wearable Sleep Study (AAUWSS)". https://zenodo.org/records/16919071. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: Aalborg University Wearable Sleep Study (AAUWSS), https://doi.org/10.5281/zenodo.16919071 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: Aalborg University Wearable Sleep Study (AAUWSS), https://doi.org/10.5281/zenodo.16919071 (version 1.1, CC-BY-4.0), retrieved 2026-12-06.
 Associated publication: https://doi.org/10.1088/1361-6579/ae5458
 
 ## What was converted
 - Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- EDF files keep all recorded signal samples unmodified (no filtering, resampling, scaling factor changes, or channel removal); header date/patient/recording fields were anonymised and non-ASCII EDF ASCII-header `phys_dim` bytes (`\xc2\xb0` / `\xc2\xb0C` / `?C` on PosAngle, RIP Phase, and Temperature channels) were repaired in-place to 7-bit ASCII (`deg` / `degC`) across all 16 EDF headers (matched in `*_channels.tsv`).
 - The file names carry no task name; the task label `sleep` was taken from the upstream record text (the upstream record description names the paradigm 'PSG' ("...rises of an overnight stay of 13 subjects wearing PSG and the wearable Empatica E4. The subject's sleep..."); no file or folder name carries a task name).
 - The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 13 subject labels result.
 
@@ -27,17 +27,20 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 8000.2 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original recordings packaged into BIDS. Sidecar sampling frequency: 8000.2 Hz.
 
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics status (statutory exemption documented in Djanian et al., *Physiol. Meas.* 2026, doi:10.1088/1361-6579/ae5458, p. 3): Data gathering was exempted from additional ethics committee approval beyond participant consent under Danish law, as no interventions were performed, and conducted under Aalborg University ethics guidelines and the Declaration of Helsinki with verbal and written informed consent from all 13 volunteers (`EthicsApprovals` not set because no formal IRB/ethics-board approval number exists).
 
 ## At a glance
 
-- 13 participant(s); 16 EEG recording(s); task(s): overnightsleep; device (sidecar): n/a; sampling 8000.2 Hz (conversion is signal-identical; details in Conversion above).
+- 13 participant(s); 16 EEG recording(s); task(s): overnightsleep; device (sidecar): n/a; sampling 8000.2 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+From Djanian et al. (*Physiological Measurement*, 2026, doi:10.1088/1361-6579/ae5458, Aalborg University open-access preprint PDF):
+> "Data gathering for the small-scale dataset was planned in collaboration with Dr. Pia Dreyer, professor in nursing. Dr. Dreyer deemed that an additional ethics approval, beyond participant consent, was unnecessary according to Danish law, as no interventions were performed on the subjects. The research was conducted in accordance with the Declaration of Helsinki. We followed the ethics guidelines of Aalborg University at the time of the study. All participants were volunteers and were verbally informed, along with a written explanation. All participants consented."
+
+Because this non-interventional observational data collection is legally exempt from additional ethics committee approval under Danish law beyond informed consent, `EthicsApprovals` is not populated with a formal board protocol number.

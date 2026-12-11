@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-06T20:16:08+00:00",
-  "dataset_id": "bids",
+  "generated_at": "2026-12-11T14:11:39+00:00",
+  "dataset_id": "sv2_cure_nm001332",
   "dataset_title": "Aalborg University Wearable Sleep Study (AAUWSS)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -210,7 +210,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261206T201513Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261211T141134Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -228,30 +228,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "6f98e0b77823873a",
+      "cache_root": "bb1833080e4ffb56",
       "complete": true
     },
-    "generated_at": "2026-12-06T20:15:13+00:00",
-    "invocation_id": "52be361c60b847aabb4bc81ba08b00eb",
+    "generated_at": "2026-12-11T14:11:34+00:00",
+    "invocation_id": "895c72a40a8d47e693efb9311abe5a22",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00044593214988708496,
-        "overview": 0.0013222098350524902,
-        "data_volume": 0.002921551465988159,
-        "study_overview": 10.592353358864784,
-        "sensor3d": 0.00023677945137023926,
-        "events": 0.009148433804512024,
-        "evoked": 7.4356794357299805e-06,
-        "decoding": 3.159046173095703e-06,
-        "drop_grid": 5.155801773071289e-06,
-        "encoding": 5.066394805908203e-06,
-        "connectivity": 6.020069122314453e-06,
-        "config": 0.516202375292778,
-        "runtime": 0.00015243887901306152
+        "verdict": 0.00024096667766571045,
+        "overview": 0.0006742328405380249,
+        "data_volume": 0.0016529709100723267,
+        "study_overview": 0.2707797884941101,
+        "sensor3d": 0.00012487173080444336,
+        "events": 0.004906937479972839,
+        "evoked": 2.6971101760864258e-06,
+        "decoding": 1.7583370208740234e-06,
+        "drop_grid": 1.8477439880371094e-06,
+        "encoding": 1.8924474716186523e-06,
+        "connectivity": 1.6093254089355469e-06,
+        "config": 0.004976525902748108,
+        "runtime": 0.00011587142944335938
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -259,7 +259,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-06T20:15:13+00:00",
+      "recorded_at": "2026-12-11T14:11:34+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -267,18 +267,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 51.09244279563427,
-      "accounted_s": 44.19475953280926,
-      "overhead_s": 6.897683262825012,
+      "total_s": 0.6314854323863983,
+      "accounted_s": 0.520731583237648,
+      "overhead_s": 0.1107538491487503,
       "phases": {
-        "events loading (Study.run)": 4.8244029730558395,
-        "events url map": 0.013250589370727539,
-        "figures build": 0.002701789140701294,
-        "verdict": 0.0004566013813018799,
-        "report + figures": 39.35394757986069
+        "events loading (Study.run)": 0.17124174535274506,
+        "events url map": 0.007689535617828369,
+        "figures build": 0.0017608404159545898,
+        "verdict": 0.00021436810493469238,
+        "report + figures": 0.3398250937461853
       },
       "steps": {}
-    }
+    },
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261211T141134Z_validation.single.html"
   },
   "failures": []
 }

@@ -12,13 +12,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.16919071",
-      "URL": "https://zenodo.org/records/16919071"
+      "URL": "https://zenodo.org/records/16919071",
+      "Version": "1.1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1088/1361-6579/ae5458",
     "https://zenodo.org/records/16919071"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
